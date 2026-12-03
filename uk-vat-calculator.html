@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK VAT Calculator 2026 – Add or Remove 20% VAT | S7 FreeTools</title>
+    <meta name="description" content="Free UK VAT calculator. Add VAT to a net price or remove VAT from a gross total at 20%, 5% or 0%. Instant, private, no sign-up.">
+    <meta property="og:title" content="UK VAT Calculator 2026 – Add or Remove 20% VAT | S7 FreeTools">
+    <meta property="og:description" content="Free UK VAT calculator. Add VAT to a net price or remove VAT from a gross total at 20%, 5% or 0%. Instant, private, no sign-up.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://s7-freetools.pages.dev/uk-vat-calculator">
+    <meta property="og:image" content="https://s7-freetools.pages.dev/assets/og-uk-vat-calculator.jpg">
+    <meta property="og:site_name" content="S7 FreeTools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://s7-freetools.pages.dev/assets/og-uk-vat-calculator.jpg">
+    <!-- Critical Theme Script & CSS to prevent white-flash -->
+    <script>
+        (function() {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <style>
+        :root { --bg-color: #f8fafc; }
+        [data-theme="dark"] { --bg-color: #0b1120; }
+        body { background-color: var(--bg-color); }
+    </style>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="canonical" href="https://s7-freetools.pages.dev/uk-vat-calculator">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+    <meta name="theme-color" content="#6366f1">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate VAT from a gross price?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the gross price by 1.2 for 20% VAT. The difference between the gross and the result is the VAT amount."}}, {"@type": "Question", "name": "What is the current UK VAT rate?", "acceptedAnswer": {"@type": "Answer", "text": "The standard UK VAT rate is 20%, with a 5% reduced rate and a 0% zero rate for qualifying goods and services."}}, {"@type": "Question", "name": "Why is removing 20% from a total wrong?", "acceptedAnswer": {"@type": "Answer", "text": "VAT is calculated on the net price, so the gross is net × 1.2. Dividing by 1.2 reverses it correctly."}}, {"@type": "Question", "name": "Is this calculator suitable for filing a VAT return?", "acceptedAnswer": {"@type": "Answer", "text": "It is for quick estimates only. Use your accounting software and HMRC guidance for official returns."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://s7-freetools.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "UK VAT Calculator", "item": "https://s7-freetools.pages.dev/uk-vat-calculator"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "UK VAT Calculator", "url": "https://s7-freetools.pages.dev/uk-vat-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="logo">S7 FreeTools</a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/privacy">Privacy</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                    <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode"><svg class="sun-icon" viewBox="0 0 24 24" style="display:none;"><path d="M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M11,1L13,1V5.32L11,5.32V1M5.51,6.92L8.54,3.9L9.96,5.31L6.93,8.34L5.51,6.92M18.49,6.92L17.07,8.34L14.04,5.31L15.46,3.9L18.49,6.92M1,11H5.32V13H1V11M18.68,11H23V13H18.68V11M5.51,17.08L6.93,15.66L9.96,18.69L8.54,20.1L5.51,17.08M18.49,17.08L20.1,18.69L17.07,20.1L15.46,18.69L18.49,17.08M11,18.68L13,18.68V23L11,23V18.68Z" /></svg><svg class="moon-icon" viewBox="0 0 24 24"><path d="M17.75,4.09L15.22,6.03L16.13,9.09L13.5,7.28L10.87,9.09L11.78,6.03L9.25,4.09L12.44,4L13.5,1L14.56,4L17.75,4.09M21.25,11L19.61,12.25L20.2,14.23L18.5,13.06L16.8,14.23L17.39,12.25L15.75,11L17.81,10.95L18.5,9L19.19,10.95L21.25,11M18.97,15.95C19.8,15.87 20.69,17.05 20.16,17.8C19.84,18.25 19.5,18.67 19.11,19.04C17.65,20.46 15.68,21.31 13.5,21.31C9.09,21.31 5.5,17.72 5.5,13.31C5.5,11.13 6.35,9.16 7.77,7.7C8.14,7.31 8.56,6.97 9.01,6.65C9.76,6.12 10.94,7.01 10.86,7.84C10.74,9.25 11.23,10.74 12.26,11.77C13.29,12.8 14.78,13.29 16.19,13.17C17.02,13.1 18.06,13.88 18.06,14.72V15.29L18.97,15.95Z" /></svg></button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero"><div class="container"><h1>UK VAT Calculator</h1><p>Add VAT to a net price or work backwards from a VAT-inclusive total. Built for UK sellers, freelancers and shoppers.</p></div></section>
+        <section class="tool-section"><div class="container"><div class="tool-container" style="max-width:600px;margin:2rem auto;">
+            <div class="flex-responsive" style="margin-bottom:1.5rem;justify-content:center;">
+                <label style="cursor:pointer;display:flex;align-items:center;gap:.5rem;"><input type="radio" name="taxMode" value="add" checked> Add VAT</label>
+                <label style="cursor:pointer;display:flex;align-items:center;gap:.5rem;"><input type="radio" name="taxMode" value="remove"> Remove VAT</label>
+            </div>
+            <div class="form-group"><label for="amountInput">Amount (GBP)</label>
+                <input type="number" id="amountInput" class="input-field" placeholder="e.g. 100" min="0" step="any"></div>
+            <div class="form-group"><label for="rateSelect">Rate</label><select id="rateSelect" class="input-field"></select></div>
+            <div class="form-group" id="customRateGroup" style="display:none;"><label for="customRate">Custom rate (%)</label>
+                <input type="number" id="customRate" class="input-field" placeholder="e.g. 8.25" step="any" min="0"></div>
+            <div id="resultsSection" style="display:none;margin-top:1.5rem;">
+                <h3 style="text-align:center;margin-bottom:1rem;">Result <button id="copyResultBtn" class="btn" style="padding:.25rem .75rem;font-size:.875rem;margin-left:1rem;">Copy</button></h3>
+                <div class="stats-grid">
+                    <div class="stat-card"><div id="resNet" class="stat-value">0</div><div class="stat-label">Net (before tax)</div></div>
+                    <div class="stat-card"><div id="resGross" class="stat-value" style="color:var(--primary-color);">0</div><div class="stat-label">Gross (with tax)</div></div>
+                    <div class="stat-card" style="grid-column:1/-1;"><div id="resTax" class="stat-value">0</div><div class="stat-label">Tax amount at <span id="resRate"></span></div></div>
+                </div></div>
+        </div></div></section>
+        <section class="article-section" style="padding:var(--space-mobile-lg) 0;"><div class="container">
+            <h2>How the UK VAT works</h2>
+            <div class="article-content"><p>The UK has three VAT rates. The <strong>standard rate is 20%</strong> and covers most goods and services. The <strong>reduced rate of 5%</strong> applies to items such as domestic fuel and children's car seats. The <strong>zero rate (0%)</strong> applies to most food, children's clothes and books, so VAT is charged but at 0%.</p><p><strong>To add VAT:</strong> multiply the net price by 1.20. A £100 net price becomes £120, of which £20 is VAT. <strong>To remove VAT:</strong> divide the gross price by 1.20. A £120 total contains £100 net and £20 VAT. Do not take 20% off the gross figure; that gives the wrong answer (£96).</p><p>If your taxable turnover is above the VAT registration threshold you must register with HMRC and charge VAT on your invoices. Always confirm current thresholds and rates on GOV.UK before filing.</p>
+                <div style="background-color:var(--card-bg);border-left:4px solid #f59e0b;padding:1rem;margin-top:1rem;border-radius:4px;"><strong>Disclaimer:</strong> For estimates only. Rates change; confirm with your tax authority.</div></div>
+            <h2>Frequently Asked Questions</h2><div class="faq-list"><div class="faq-item"><h3>How do I calculate VAT from a gross price?</h3><p>Divide the gross price by 1.2 for 20% VAT. The difference between the gross and the result is the VAT amount.</p></div><div class="faq-item"><h3>What is the current UK VAT rate?</h3><p>The standard UK VAT rate is 20%, with a 5% reduced rate and a 0% zero rate for qualifying goods and services.</p></div><div class="faq-item"><h3>Why is removing 20% from a total wrong?</h3><p>VAT is calculated on the net price, so the gross is net × 1.2. Dividing by 1.2 reverses it correctly.</p></div><div class="faq-item"><h3>Is this calculator suitable for filing a VAT return?</h3><p>It is for quick estimates only. Use your accounting software and HMRC guidance for official returns.</p></div></div>
+            <h2>More calculators</h2>
+            <p><a href="/gst-calculator">India GST</a> · <a href="/uk-vat-calculator">UK VAT</a> · <a href="/canada-gst-hst-calculator">Canada GST/HST</a> · <a href="/australia-gst-calculator">Australia GST</a> · <a href="/us-sales-tax-calculator">US Sales Tax</a> · <a href="/discount-calculator">Discount</a> · <a href="/emi-calculator">EMI</a></p>
+        </div></section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <ul class="footer-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/contact">Contact</a></li>
+                </ul>
+            <p class="copyright">&copy; 2026 S7 FreeTools. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="/js/main.js"></script>
+    <script>window.TAX={"currency": "GBP", "locale": "en-GB", "defaultIndex": 0, "rates": [{"label": "Standard rate", "rate": 20}, {"label": "Reduced rate", "rate": 5}, {"label": "Zero rate", "rate": 0}]};</script>
+    <script src="/js/regional-tax.js"></script>
+</body>
+</html>

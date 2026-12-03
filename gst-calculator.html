@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free online GST Calculator. Easily add or remove GST from your price. Calculates CGST and SGST splits instantly for standard 5%, 12%, 18%, and 28% slabs.">
-    <title>Free GST Calculator Online | Add or Remove GST | S7 FreeTools</title>
+    <meta name="description" content="Free GST calculator for India (2026 rates). Add GST or find GST from the total amount (reverse GST) with CGST and SGST split at 5%, 18% and 40%.">
+    <title>GST Calculator India – Add or Remove GST (Reverse GST) | S7 FreeTools</title>
     
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Free GST Calculator Online | Add or Remove GST | S7 FreeTools">
-    <meta property="og:description" content="Free online GST Calculator. Easily add or remove GST from your price. Calculates CGST and SGST splits instantly for standard 5%, 12%, 18%, and 28% slabs.">
+    <meta property="og:title" content="GST Calculator India – Add or Remove GST (Reverse GST) | S7 FreeTools">
+    <meta property="og:description" content="Free GST calculator for India (2026 rates). Add GST or find GST from the total amount (reverse GST) with CGST and SGST split at 5%, 18% and 40%.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://s7-freetools.pages.dev/gst-calculator.html">
+    <meta property="og:url" content="https://s7-freetools.pages.dev/gst-calculator">
     <meta property="og:image" content="https://s7-freetools.pages.dev/assets/og-gst-calculator.jpg">
+    <meta property="og:site_name" content="S7 FreeTools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://s7-freetools.pages.dev/assets/og-gst-calculator.jpg">
     
     <!-- Critical Theme Script & CSS to prevent white-flash -->
     <script>
@@ -30,7 +33,7 @@
 
     <link rel="stylesheet" href="css/style.css">
     
-    <link rel="canonical" href="https://s7-freetools.pages.dev/gst-calculator.html">
+    <link rel="canonical" href="https://s7-freetools.pages.dev/gst-calculator">
 
     <script type="application/ld+json">
     {
@@ -52,10 +55,10 @@
         }
       }, {
         "@type": "Question",
-        "name": "Can I calculate a custom GST rate?",
+        "name": "How do I remove GST from a total amount (reverse GST)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes! While the tool defaults to the standard 5%, 12%, 18%, and 28% slabs, you can select 'Custom' from the dropdown to enter any percentage rate you need."
+          "text": "Divide the GST-inclusive total by 1 plus the rate. At 18%, divide by 1.18: a total of ₹1,180 gives a base of ₹1,000 and GST of ₹180. Do not simply subtract 18% from the total, because that gives the wrong base amount."
         }
       }]
     }
@@ -82,7 +85,7 @@
         "@type": "ListItem",
         "position": 3,
         "name": "Free GST Calculator Online",
-        "item": "https://s7-freetools.pages.dev/gst-calculator.html"
+        "item": "https://s7-freetools.pages.dev/gst-calculator"
       }]
     }
     </script>
@@ -105,10 +108,10 @@
             <nav class="nav-menu">
                 <ul>
                     <li><a href="/">Home</a></li>
-                    <li><a href="blog/index.html">Blog</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="privacy.html">Privacy</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/privacy">Privacy</a></li>
+                    <li><a href="/contact">Contact</a></li>
                     <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode"><svg class="sun-icon" viewBox="0 0 24 24" style="display:none;"><path d="M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M11,1L13,1V5.32L11,5.32V1M5.51,6.92L8.54,3.9L9.96,5.31L6.93,8.34L5.51,6.92M18.49,6.92L17.07,8.34L14.04,5.31L15.46,3.9L18.49,6.92M1,11H5.32V13H1V11M18.68,11H23V13H18.68V11M5.51,17.08L6.93,15.66L9.96,18.69L8.54,20.1L5.51,17.08M18.49,17.08L20.1,18.69L17.07,20.1L15.46,18.69L18.49,17.08M11,18.68L13,18.68V23L11,23V18.68Z" /></svg><svg class="moon-icon" viewBox="0 0 24 24"><path d="M17.75,4.09L15.22,6.03L16.13,9.09L13.5,7.28L10.87,9.09L11.78,6.03L9.25,4.09L12.44,4L13.5,1L14.56,4L17.75,4.09M21.25,11L19.61,12.25L20.2,14.23L18.5,13.06L16.8,14.23L17.39,12.25L15.75,11L17.81,10.95L18.5,9L19.19,10.95L21.25,11M18.97,15.95C19.8,15.87 20.69,17.05 20.16,17.8C19.84,18.25 19.5,18.67 19.11,19.04C17.65,20.46 15.68,21.31 13.5,21.31C9.09,21.31 5.5,17.72 5.5,13.31C5.5,11.13 6.35,9.16 7.77,7.7C8.14,7.31 8.56,6.97 9.01,6.65C9.76,6.12 10.94,7.01 10.86,7.84C10.74,9.25 11.23,10.74 12.26,11.77C13.29,12.8 14.78,13.29 16.19,13.17C17.02,13.1 18.06,13.88 18.06,14.72V15.29L18.97,15.95Z" /></svg></button></li>
                 </ul>
             </nav>
@@ -127,8 +130,8 @@
         </nav>
         <section class="hero">
             <div class="container">
-                <h1>Free GST Calculator</h1>
-                <p>Instantly add or remove GST from your prices. Get a clean breakdown of CGST and SGST splits for your invoices.</p>
+                <h1>GST Calculator India – Add or Remove GST</h1>
+                <p>Find GST from a total amount (reverse GST) or add GST to a base price. Instant CGST and SGST split for your invoices, updated for the 5% / 18% / 40% slabs.</p>
                 <div style="margin-top: 1.5rem; text-align: center;">
                     <button onclick="shareTool()" class="btn btn-outline" aria-label="Share this tool">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.5rem;"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
@@ -159,10 +162,10 @@
                     <div class="form-group" style="margin-bottom: var(--space-4);">
                         <label for="gstRate">GST Rate</label>
                         <select id="gstRate" class="input-field">
-                            <option value="5">5% GST</option>
-                            <option value="12">12% GST</option>
-                            <option value="18" selected>18% GST</option>
-                            <option value="28">28% GST</option>
+                            <option value="5">5% GST (essentials)</option>
+                            <option value="18" selected>18% GST (standard)</option>
+                            <option value="40">40% GST (luxury / sin goods)</option>
+                            <option value="3">3% GST (gold &amp; jewellery)</option>
                             <option value="custom">Custom Rate...</option>
                         </select>
                     </div>
@@ -207,8 +210,6 @@
                 </div>
             </div>
         </section>
-
-        <div class="container"><div class="ad-slot">Ad Space</div></div>
         
         <section class="article-section" style="padding: var(--space-mobile-lg) 0;">
             <div class="container">
@@ -223,7 +224,45 @@
                     </div>
                 </div>
 
-                <h2>Frequently Asked Questions</h2>
+                <h2>Current GST Slabs in India (from 22 September 2025)</h2>
+        <div class="article-content">
+          <p>Under the GST 2.0 reforms, the 12% and 28% slabs were removed. Most goods moved to <strong>5%</strong> or <strong>18%</strong>, and a <strong>40%</strong> rate applies to a narrow set of luxury and sin goods. Some items remain at 0% (exempt) and gold stays at 3%.</p>
+          <div style="overflow-x:auto;">
+          <table style="width:100%;border-collapse:collapse;">
+            <thead><tr><th style="text-align:left;padding:.5rem;border-bottom:1px solid var(--border-color);">Slab</th><th style="text-align:left;padding:.5rem;border-bottom:1px solid var(--border-color);">Typically applies to</th><th style="text-align:left;padding:.5rem;border-bottom:1px solid var(--border-color);">CGST + SGST</th></tr></thead>
+            <tbody>
+              <tr><td style="padding:.5rem;">5%</td><td style="padding:.5rem;">Daily essentials, packaged food, many household items</td><td style="padding:.5rem;">2.5% + 2.5%</td></tr>
+              <tr><td style="padding:.5rem;">18%</td><td style="padding:.5rem;">Standard rate: most goods and services, TVs, ACs</td><td style="padding:.5rem;">9% + 9%</td></tr>
+              <tr><td style="padding:.5rem;">40%</td><td style="padding:.5rem;">Luxury and sin goods</td><td style="padding:.5rem;">20% + 20%</td></tr>
+            </tbody>
+          </table></div>
+          <p>Always confirm the rate for your product on the official GST portal or with a tax professional, as classification decides the slab.</p>
+        </div>
+
+        <h2>How to Find GST from the Total Amount (Reverse GST)</h2>
+        <div class="article-content">
+          <p>When you only know the final price, you need to <strong>extract the GST</strong> from it. The formula is:</p>
+          <p><strong>Base price = Total ÷ (1 + GST rate/100)</strong>, then <strong>GST = Total − Base price</strong>.</p>
+          <p><strong>Worked example (18%):</strong> a bill totals ₹2,360. Base = 2,360 ÷ 1.18 = ₹2,000. GST = ₹360, split into ₹180 CGST and ₹180 SGST.</p>
+          <p><strong>Common mistake:</strong> taking 18% of ₹2,360 gives ₹424.80, which is wrong. GST is charged on the base price, not on the total.</p>
+          <p><strong>Adding GST:</strong> GST = Base × rate/100. For ₹2,000 at 18%, GST = ₹360 and the total is ₹2,360.</p>
+        </div>
+
+        <h2>CGST, SGST and IGST Explained</h2>
+        <div class="article-content">
+          <p>For a sale <strong>within one state</strong>, the GST is split equally into CGST (to the Centre) and SGST (to the state). For a sale <strong>between two states</strong>, the whole amount is charged as <strong>IGST</strong>. IGST equals CGST + SGST, so the total tax is the same.</p>
+        </div>
+
+        <h2>Link to This Calculator</h2>
+        <div class="article-content">
+          <p>Teaching or writing about GST? Copy this link code:</p>
+          <textarea readonly rows="2" style="width:100%;" onclick="this.select()">&lt;a href="https://s7-freetools.pages.dev/gst-calculator"&gt;Free GST Calculator (India)&lt;/a&gt;</textarea>
+        </div>
+
+        <h2>Other Country Calculators</h2>
+        <p><a href="/uk-vat-calculator">UK VAT</a> · <a href="/canada-gst-hst-calculator">Canada GST/HST</a> · <a href="/australia-gst-calculator">Australia GST</a> · <a href="/us-sales-tax-calculator">US Sales Tax</a></p>
+
+        <h2>Frequently Asked Questions</h2>
                 <div class="faq-list">
                     <div class="faq-item">
                         <h3>How do you calculate GST?</h3>
@@ -234,8 +273,8 @@
                         <p>CGST (Central Goods and Services Tax) and SGST (State Goods and Services Tax) are two components of GST applied to intra-state sales in India. They equally split the total GST rate (e.g., an 18% GST is split into 9% CGST and 9% SGST).</p>
                     </div>
                     <div class="faq-item">
-                        <h3>Can I calculate a custom GST rate?</h3>
-                        <p>Yes! While the tool defaults to the standard 5%, 12%, 18%, and 28% slabs, you can select 'Custom' from the dropdown to enter any percentage rate you need.</p>
+                        <h3>How do I remove GST from a total amount (reverse GST)?</h3>
+                        <p>Divide the GST-inclusive total by 1 plus the rate. At 18%, divide by 1.18: a total of ₹1,180 gives a base of ₹1,000 and GST of ₹180. Do not simply subtract 18% from the total, because that gives the wrong base amount.</p>
                     </div>
                 </div>
             </div>
@@ -251,7 +290,7 @@
                         </div>
                         <h3 class="tool-card-title">CGPA to Percentage</h3>
                         <p class="tool-card-desc">Instantly convert CGPA to percentage using standard or custom multiplier formulas.</p>
-                        <a href="cgpa-to-percentage.html" class="btn">Use Tool</a>
+                        <a href="/cgpa-to-percentage" class="btn">Use Tool</a>
                     </div>
                     <div class="tool-card" style="background-color: var(--bg-color);">
                         <div class="tool-card-icon" aria-hidden="true">
@@ -259,22 +298,20 @@
                         </div>
                         <h3 class="tool-card-title">EMI Calculator</h3>
                         <p class="tool-card-desc">Calculate your Equated Monthly Installment for loans.</p>
-                        <a href="emi-calculator.html" class="btn">Use Tool</a>
+                        <a href="/emi-calculator" class="btn">Use Tool</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-
-    <div class="container"><div class="ad-slot square" style="margin-bottom:0;">Ad Space</div></div>
     <footer class="site-footer">
         <div class="container footer-content">
             <ul class="footer-links">
                 <li><a href="/">Home</a></li>
-                <li><a href="blog/index.html">Blog</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="privacy.html">Privacy</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/contact">Contact</a></li>
                 </ul>
             <p class="copyright">&copy; 2026 S7 FreeTools. All rights reserved.</p>
         </div>

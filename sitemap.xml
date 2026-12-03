@@ -2,146 +2,142 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://s7-freetools.pages.dev/</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/image-compressor.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/image-compressor</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/word-counter.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/word-counter</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/age-calculator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/age-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/qr-code-generator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/qr-code-generator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/password-generator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/password-generator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/unit-converter.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/unit-converter</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/bmi-calculator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/bmi-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/cgpa-to-percentage.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/cgpa-to-percentage</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/json-formatter.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/json-formatter</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/text-case-converter.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/text-case-converter</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/emi-calculator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/emi-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/gst-calculator.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/gst-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/discount-calculator.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/discount-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/simple-interest-calculator.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/simple-interest-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/base64-encoder-decoder.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/base64-encoder-decoder</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/color-palette-generator.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://s7-freetools.pages.dev/color-palette-generator</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://s7-freetools.pages.dev/blog/</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/blog/reduce-image-file-size.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/blog/reduce-image-file-size</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/blog/cgpa-to-percentage-guide.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/blog/cgpa-to-percentage-guide</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/blog/emi-calculation-guide.html</loc>
-    <lastmod>2026-08-17</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/blog/emi-calculation-guide</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/about.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/about</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/privacy.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/privacy</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://s7-freetools.pages.dev/contact.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://s7-freetools.pages.dev/contact</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://s7-freetools.pages.dev/uk-vat-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://s7-freetools.pages.dev/canada-gst-hst-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://s7-freetools.pages.dev/australia-gst-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://s7-freetools.pages.dev/us-sales-tax-calculator</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>

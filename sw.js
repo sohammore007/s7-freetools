@@ -1,10 +1,41 @@
-const CACHE_NAME = 'freetools-cache-v5';
+const CACHE_NAME = 'freetools-cache-v4';
 const ASSETS_TO_CACHE = [
+  '/',
+  '/index.html',
+  '/about.html',
+  '/privacy.html',
+  '/contact.html',
+  '/image-compressor.html',
+  '/word-counter.html',
+  '/age-calculator.html',
+  '/qr-code-generator.html',
+  '/unit-converter.html',
   '/css/style.css',
   '/js/main.js',
-  '/js/regional-tax.js',
+  '/js/image-compressor.js',
+  '/js/word-counter.js',
+  '/js/age-calculator.js',
+  '/js/qr-code.js',
+  '/js/qrcodegen.js',
+  '/js/unit-converter.js',
   '/assets/icon.svg',
-  '/manifest.json'
+  '/manifest.json',
+  '/password-generator.html',
+  '/bmi-calculator.html',
+  '/js/password-generator.js',
+  '/js/bmi-calculator.js',
+  '/blog/index.html',
+  '/blog/reduce-image-file-size.html',
+  '/blog/cgpa-to-percentage-guide.html',
+  '/blog/emi-calculation-guide.html',
+  '/discount-calculator.html',
+  '/js/discount-calculator.js',
+  '/base64-encoder-decoder.html',
+  '/js/base64-encoder-decoder.js',
+  '/simple-interest-calculator.html',
+  '/js/simple-interest-calculator.js',
+  '/color-palette-generator.html',
+  '/js/color-palette-generator.js'
 ];
 
 // Install Event
